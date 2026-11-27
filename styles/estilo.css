@@ -1,0 +1,105 @@
+body{
+    margin: 0;
+    font-family: sans-serif;
+    background-color:#ccc  ;
+
+}
+.conteudo1{
+    background-image: url(../bg-4.jpg);
+    height: 800px;
+    background-size: cover;
+    background-attachment:fixed;
+    background-position:right center;
+    padding-top: 1px;
+}
+.conteudo2{
+    margin: 50px auto 0;
+    width: 80%;
+    text-align: center;
+    
+}
+.conteudo2 h1{
+    font-size: 100px;
+    text-shadow: -2px 1px 1px #f1f1ed;
+    text-transform: uppercase;
+    margin-bottom: 0;
+    padding: 15px;
+
+
+}
+.conteudo2 p{
+    background-color: rgba(0,0,0, .5);
+    font-size: 18px;
+    display: inline-block;
+    padding: 10px;
+    border-bottom:2PX solid rgb(184, 182, 179); 
+    color: rgb(253, 253, 253);  
+
+}
+.conteudo1 nav ul{
+    margin: 20px 50px 0 0;
+    text-align: right;
+}
+.conteudo1 nav li{
+    display: inline-block;
+    list-style-type:none;
+    border:1px solid #ffffff;
+    margin-left: 16px;
+
+}
+.conteudo1 nav a{
+    background-color: rgba(0,0 ,0 , .5);
+    padding: 16px;
+    display: block;
+    color: #ccc;
+    text-decoration:none;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-size: 15px;              
+
+}
+
+/* aula de quinta-feira */
+
+.conteudo1 nav a:hover{
+    background-color: rgba(129, 126, 126, 0.5);
+}
+main{
+    width: 70%;
+    margin: auto;
+    max-width: 800px;
+    
+}
+
+article{
+    margin-bottom: 32px;
+    margin-top: 32px;
+    background-color: white;
+    padding: 16px;
+}
+article h2{
+    border-bottom:2px solid #ccc;
+    background-color: #eee;
+    padding: 10px;
+    margin-top: 0;
+}
+.btn{
+    background-color: #ccc;
+    text-decoration: none;
+    display: block;
+    padding:12px;
+    border-radius: 11px;
+    margin-left: auto;
+    width: fit-content;
+    
+}
+footer{
+ background-color: rgb(92, 94, 94);
+ color: white;
+ padding: 20px;
+ text-align: center;
+ text-shadow: 2px 2px 2px black;
+
+}
+
+
